@@ -1,0 +1,30 @@
+# Credentials and local tool configuration
+.env
+.env.*
+!.env.example
+secrets.env
+/.aws/
+/.agents/
+/.codex/
+
+# OPNsense configuration exports and Proxmox guest backups
+config-OPNsense*.xml
+config.xml
+vzdump-*
+
+# Terraform working data, state, plans, and local inputs
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+crash.*.log
+.terraformrc
+terraform.rc
